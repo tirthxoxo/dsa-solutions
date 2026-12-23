@@ -1,11 +1,11 @@
 # DSA Solutions — Tirth Darji
 
 ## 🚀 Live Demo
-https://muse.ai/s/tier-1-project-demos-sxh71jo6xcxcxu2/BqsiNpBqGJFPkZk4KbYWvKBmb8wBEoME25kMYW37qk8
+https://tirthxoxo.github.io/demos/
 
 ![DSA Solutions](docs/screenshot.svg)
 
-**Live demo:** https://muse.ai/s/tier-1-project-demos-sxh71jo6xcxcxu2/BqsiNpBqGJFPkZk4KbYWvKBmb8wBEoME25kMYW37qk8
+**Live demo:** https://tirthxoxo.github.io/demos/
 
 LeetCode / GFG solutions in Java, organised by topic. Each file notes the approach and time/space complexity.
 

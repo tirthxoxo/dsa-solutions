@@ -38,3 +38,14 @@ Daily practice — new solutions added regularly.
 
 ## Author
 Tirth Darji — [github.com/tirthxoxo](https://github.com/tirthxoxo)
+
+## Languages
+- **Java** — 11 solutions (arrays, strings, linked list, trees, DP)
+- **Python** — `python/solutions.py` mirror of 5 problems with unit tests
+- **C++** — `cpp/solutions.cpp` mirror of 3 problems with assert tests
+
+### Run tests
+```bash
+cd python && python3 -m unittest test_solutions -v
+g++ -std=c++17 -o /tmp/dsa cpp/solutions.cpp && /tmp/dsa
+```
